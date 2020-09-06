@@ -1,6 +1,8 @@
 ### Progammation fonctionnelle avancée
 
-* Les TD de la semaine du 7.9 sont annulés, mais pas les CM, qui ont lieu en distanciel.
-* Ecoutez les cours magistraux CM1 & CM2, enregistrés en vidéo ici: [>>>](https://drive.google.com/drive/folders/1GW2ef4SZIWz157LB-T2n5bthH3L7y12I?usp=sharing)
-* Posez des questions sur le CM1 le 9.9 de 14:00 à 15:30 [>>>](https://meet.google.com/fkb-ukpk-fds)
-* Posez des questions sur le CM2 le 10.9 de 14:00 à 15:30 [>>>](https://meet.google.com/egf-wqrc-eud)
+_Semane du 7.9: les TDs sont annulés, mais pas les CM, qui ont lieu en distanciel. Cette semaine:_
+1. Ecoutez le premier cours magistral (CM1) enregistré en vidéo ici: [>>>](https://drive.google.com/drive/folders/1GW2ef4SZIWz157LB-T2n5bthH3L7y12I?usp=sharing)
+2. Si vous sentez  que vous n'avez pas les prérequis, rattrapez de toute urgence en étudiant ceci: [>>>](https://www.lri.fr/~conchon/IPF/)
+3. Posez des questions sur le CM1 le 9.9 de 14:00 à 15:30 [>>>](https://meet.google.com/fkb-ukpk-fds)
+4. Ecoutez le CM2 [>>>](https://drive.google.com/drive/folders/1GW2ef4SZIWz157LB-T2n5bthH3L7y12I?usp=sharing)
+5. Posez des questions sur le CM2 le 10.9 de 14:00 à 15:30 [>>>](https://meet.google.com/egf-wqrc-eud)
